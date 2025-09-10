@@ -253,7 +253,7 @@ export default function App() {
             🃏 Rummy
           </div>
           <div className="text-green-200 text-base sm:text-lg">
-            Find sets & sequences. Tap cards, drag to rearrange.
+            Find sets & sequences. Tap cards, drag to rearrange - Senti.
           </div>
         </div>
         {/* SCORE BADGE */}
@@ -355,17 +355,8 @@ export default function App() {
             </div>
           </div>
         )}
-        {/* FOOTER */}
-        <footer className="mt-6 text-center text-green-200 text-xs">
-          Built w/ React & Tailwind CSS, mobile optimized.
-        </footer>
+        
       </div>
     </main>
   );
 }
-/* git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/MohammedThathir1/Game.git
-git push -u origin main */
